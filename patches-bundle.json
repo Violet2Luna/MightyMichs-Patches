@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-20T20:53:49",
-  "description": "## [1.22.0](https://github.com/mich111discord/MightyMichs-Patches/compare/v1.21.1...v1.22.0) (2026-12-20)\n\n### ✨ New Features\n\n* release pending patches (WhatsApp, Wearfit, HiTV, Mangra, Scoreboard) ([325e047](https://github.com/mich111discord/MightyMichs-Patches/commit/325e047e8457fba5dcf3ebb318e51fee6990eb1c)), closes [#101](https://github.com/mich111discord/MightyMichs-Patches/issues/101) [#79](https://github.com/mich111discord/MightyMichs-Patches/issues/79) [#107](https://github.com/mich111discord/MightyMichs-Patches/issues/107) [#105](https://github.com/mich111discord/MightyMichs-Patches/issues/105) [#87](https://github.com/mich111discord/MightyMichs-Patches/issues/87) [#100](https://github.com/mich111discord/MightyMichs-Patches/issues/100)",
-  "download_url": "https://github.com/mich111discord/MightyMichs-Patches/releases/download/v1.22.0/patches-1.22.0.mpp",
+  "created_at": "2026-12-20T20:59:29",
+  "description": "## [1.23.0](https://github.com/mich111discord/MightyMichs-Patches/compare/v1.22.0...v1.23.0) (2026-12-20)\n\n### ✨ New Features\n\n* HiTVCompatibility.kt ([2fee737](https://github.com/mich111discord/MightyMichs-Patches/commit/2fee737f9b470b0c0411aa1a1726050dc00a3cd5))\n* ModPrefs.kt ([d403dce](https://github.com/mich111discord/MightyMichs-Patches/commit/d403dce6bed33aa958ef0ad871677d97e8ba4dbe))\n* ScoreboardCompatibility.kt ([467607a](https://github.com/mich111discord/MightyMichs-Patches/commit/467607a4e48783f3d144e55ceafed65cbabec219))\n* WearfitProCompatibility.kt ([0c4e544](https://github.com/mich111discord/MightyMichs-Patches/commit/0c4e544f3b57663fc52ad108e37c02a3ed6809d4))",
+  "download_url": "https://github.com/mich111discord/MightyMichs-Patches/releases/download/v1.23.0/patches-1.23.0.mpp",
   "signature_download_url": "",
-  "version": "1.22.0"
+  "version": "1.23.0"
 }

@@ -1,3 +1,12 @@
+## [1.23.0](https://github.com/mich111discord/MightyMichs-Patches/compare/v1.22.0...v1.23.0) (2026-12-20)
+
+### ✨ New Features
+
+* HiTVCompatibility.kt ([2fee737](https://github.com/mich111discord/MightyMichs-Patches/commit/2fee737f9b470b0c0411aa1a1726050dc00a3cd5))
+* ModPrefs.kt ([d403dce](https://github.com/mich111discord/MightyMichs-Patches/commit/d403dce6bed33aa958ef0ad871677d97e8ba4dbe))
+* ScoreboardCompatibility.kt ([467607a](https://github.com/mich111discord/MightyMichs-Patches/commit/467607a4e48783f3d144e55ceafed65cbabec219))
+* WearfitProCompatibility.kt ([0c4e544](https://github.com/mich111discord/MightyMichs-Patches/commit/0c4e544f3b57663fc52ad108e37c02a3ed6809d4))
+
 ## [1.22.0](https://github.com/mich111discord/MightyMichs-Patches/compare/v1.21.1...v1.22.0) (2026-12-20)
 
 ### ✨ New Features
