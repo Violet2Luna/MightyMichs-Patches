@@ -1,3 +1,9 @@
+## [1.22.0](https://github.com/mich111discord/MightyMichs-Patches/compare/v1.21.1...v1.22.0) (2026-12-20)
+
+### ✨ New Features
+
+* release pending patches (WhatsApp, Wearfit, HiTV, Mangra, Scoreboard) ([325e047](https://github.com/mich111discord/MightyMichs-Patches/commit/325e047e8457fba5dcf3ebb318e51fee6990eb1c)), closes [#101](https://github.com/mich111discord/MightyMichs-Patches/issues/101) [#79](https://github.com/mich111discord/MightyMichs-Patches/issues/79) [#107](https://github.com/mich111discord/MightyMichs-Patches/issues/107) [#105](https://github.com/mich111discord/MightyMichs-Patches/issues/105) [#87](https://github.com/mich111discord/MightyMichs-Patches/issues/87) [#100](https://github.com/mich111discord/MightyMichs-Patches/issues/100)
+
 ## [1.21.1](https://github.com/mich111discord/MightyMichs-Patches/compare/v1.21.0...v1.21.1) (2026-12-15)
 
 ### 🐛 Bug Fixes
